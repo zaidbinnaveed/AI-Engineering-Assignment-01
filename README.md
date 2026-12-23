@@ -18,7 +18,11 @@ An educational, understandable, and production-ready **Pre-LN Causal Decoder-Onl
 
 ---
 
-## Executive Summary & Key Results
+## Explore the model
+
+Start with the [attention derivation](docs/manual_attention.md), then follow the [architecture guide](docs/architecture.md) to see how the components fit together. For inference, go straight to the [API guide](api/README.md).
+
+## Key results
 
 | Metric | Result | Notes |
 | :--- | :--- | :--- |
